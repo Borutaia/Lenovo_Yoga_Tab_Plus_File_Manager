@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">File Manager</string>
+    <string name="not_found">The built-in Android file manager (DocumentsUI) could not be opened on this device.</string>
+</resources>
