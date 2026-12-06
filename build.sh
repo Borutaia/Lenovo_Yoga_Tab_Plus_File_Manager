@@ -14,8 +14,8 @@ BT="$ANDROID_SDK/build-tools/34.0.0"
 ANDROID_JAR="$ANDROID_SDK/platforms/android-34/android.jar"
 export JAVA_HOME PATH="$JAVA_HOME/bin:$PATH"
 
-SRC=app/src/main
-OUT=build
+SRC=android/app/src/main
+OUT=APK
 APK_NAME="File Manager.apk"
 KEYSTORE=release.keystore
 
@@ -63,4 +63,4 @@ fi
 "$BT/apksigner.bat" verify "$STAGING/$APK_NAME"
 mv -f -- "$STAGING/$APK_NAME" "$OUT/$APK_NAME"
 
-echo "==> Done: build/$APK_NAME"
+echo "==> Done: APK/$APK_NAME"
